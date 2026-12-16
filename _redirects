@@ -1,0 +1,10 @@
+# What this file does: sends every visitor of sing.nativebio.net to the SING page
+# that now lives on the main NativeBio website. Cloudflare Pages reads this file
+# on each deploy and answers every request with a redirect instead of the old page.
+#
+# Why 302 (temporary) and not 301 (permanent): browsers remember a 301 forever, so
+# a mistake in the target address could not be taken back for people who already
+# visited. Switch to 301 once the nativebio.org page address is final.
+#
+# To undo the redirect: delete this file and merge; the old page comes back.
+/*  https://nativebio.org/education-training/sing  302

@@ -31,6 +31,8 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           cp -R assets _site/
+          # _redirects sends visitors to the SING page on nativebio.org (see the file).
+          if [ -f _redirects ]; then cp _redirects _site/; fi
 
       - name: Deploy
         id: deploy
